@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESP32 Drone Controller</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <header>
+        <h2>ESP32 <span>DRONE</span></h2>
+        <div id="connection">DISCONNECTED</div>
+    </header>
+
+    <main>
+        <section class="telemetry">
+            <div class="data">
+                <small>THROTTLE</small>
+                <strong id="throttle">0</strong>
+            </div>
+            <div class="data">
+                <small>YAW</small>
+                <strong id="yaw">0</strong>
+            </div>
+            <div class="data">
+                <small>PITCH</small>
+                <strong id="pitch">0</strong>
+            </div>
+            <div class="data">
+                <small>ROLL</small>
+                <strong id="roll">0</strong>
+            </div>
+        </section>
+
+        <section class="controls">
+            <div class="joystick-section">
+                <h3>LEFT STICK</h3>
+                <div class="joystick" id="left-stick">
+                    <div class="knob"></div>
+                </div>
+                <p>YAW / THROTTLE</p>
+            </div>
+
+            <div class="joystick-section">
+                <h3>RIGHT STICK</h3>
+                <div class="joystick" id="right-stick">
+                    <div class="knob"></div>
+                </div>
+                <p>ROLL / PITCH</p>
+            </div>
+        </section>
+
+        <section class="status">
+            <div>MODE: <strong>SIMULATION</strong></div>
+            <div>LINK: <strong id="link">WAITING</strong></div>
+            <button id="disarm">RESET CONTROLS</button>
+        </section>
+    </main>
+
+    <script src="/js/websocket.js"></script>
+    <script src="/js/joystick.js"></script>
+</body>
+</html>

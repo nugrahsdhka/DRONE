@@ -1,0 +1,140 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #101820;
+    color: #e8f0f5;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 25px;
+    background: #182630;
+    border-bottom: 1px solid #30434e;
+}
+
+h2 {
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+h2 span {
+    color: #00d4a6;
+}
+
+#connection {
+    color: #ff6262;
+    font-size: 12px;
+}
+
+.telemetry {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    padding: 20px;
+}
+
+.data {
+    background: #1c2b35;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.data small {
+    display: block;
+    color: #91a5b1;
+    margin-bottom: 8px;
+}
+
+.data strong {
+    font-size: 24px;
+    color: #00d4a6;
+}
+
+.controls {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 25px 10px;
+    gap: 20px;
+}
+
+.joystick-section {
+    text-align: center;
+}
+
+.joystick-section h3 {
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.joystick-section p {
+    font-size: 11px;
+    color: #91a5b1;
+}
+
+.joystick {
+    width: 145px;
+    height: 145px;
+    border-radius: 50%;
+    background: #263944;
+    border: 2px solid #526975;
+    position: relative;
+    touch-action: none;
+    margin: 15px auto;
+}
+
+.knob {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: #00d4a6;
+    border: 4px solid #b4ffed;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.status {
+    text-align: center;
+    padding: 15px;
+    font-size: 12px;
+    color: #91a5b1;
+}
+
+.status strong {
+    color: #00d4a6;
+}
+
+button {
+    margin-top: 15px;
+    padding: 12px 25px;
+    border: 1px solid #00d4a6;
+    border-radius: 8px;
+    background: transparent;
+    color: #00d4a6;
+    cursor: pointer;
+}
+
+@media (max-width: 500px) {
+    .telemetry {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .controls {
+        padding-top: 10px;
+    }
+
+    .joystick {
+        width: 125px;
+        height: 125px;
+    }
+}

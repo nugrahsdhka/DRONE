@@ -1,0 +1,7 @@
+.pio/
+.vscode/
+.github/modernize/
+include/config.h
+*.log
+.DS_Store
+Thumbs.db
